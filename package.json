@@ -26,7 +26,7 @@
   },
   "homepage": "https://github.com/fx2y/mcp-code-mode#readme",
   "dependencies": {
-    "@anthropic-ai/claude-agent-sdk": "^0.1.30"
+    "@anthropic-ai/claude-agent-sdk": "^0.1.77"
   },
   "devDependencies": {
     "@types/node": "^24.10.0",
